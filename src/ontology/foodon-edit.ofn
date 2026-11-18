@@ -14703,20 +14703,6 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003193 "yofu"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00003193 "soy yogurt"@en)
 SubClassOf(obo:FOODON_00003193 obo:FOODON_00002266)
 
-# Class: obo:FOODON_00003199 (filo)
-
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003199 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003199 "A very thin unleavened dough used for making pastries such as baklava and börek in Middle Eastern and Balkan cuisines. Filo-based pastries are made by layering many sheets of filo brushed with oil or butter; the pastry is then baked."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003199 <http://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003199 wikipedia:Filo)
-AnnotationAssertion(dcterms:date obo:FOODON_00003199 "2019-09-11T23:03:21Z"^^xsd:dateTime)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "fillo"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "filo pastry"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo dough"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00003199 "filo"@en)
-SubClassOf(obo:FOODON_00003199 obo:FOODON_03311552)
-
 # Class: obo:FOODON_00003201 (landjaeger)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003201 obo:IAO_0000122)
@@ -19897,21 +19883,6 @@ AnnotationAssertion(dcterms:date obo:FOODON_00005803 "2026-07-12T18:04:34Z"^^xsd
 AnnotationAssertion(rdfs:label obo:FOODON_00005803 "clam (shell off, raw)"@en)
 SubClassOf(obo:FOODON_00005803 obo:FOODON_00005802)
 SubClassOf(obo:FOODON_00005803 obo:FOODON_03301153)
-
-# Class: obo:FOODON_00005804 (pastry)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005804 "Pastries are a class of foods, often baked or fried, made from sweet or savory doughs."@en)
-AnnotationAssertion(dcterms:contributor obo:FOODON_00005804 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(dcterms:date obo:FOODON_00005804 "2026-07-15T16:32:07Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00005804 "pastry"@en)
-SubClassOf(obo:FOODON_00005804 obo:FOODON_00002125)
-
-# Class: obo:FOODON_00005805 (pastry dough)
-
-AnnotationAssertion(dcterms:contributor obo:FOODON_00005805 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(dcterms:date obo:FOODON_00005805 "2026-07-15T16:33:45Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00005805 "pastry dough"@en)
-SubClassOf(obo:FOODON_00005805 obo:FOODON_03311552)
 
 # Class: obo:FOODON_00005806 (piece(s) of plant seed)
 
