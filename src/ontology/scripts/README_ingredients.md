@@ -6,10 +6,11 @@ Maps free-text food ingredient strings to [FoodOn](http://purl.obolibrary.org/ob
 
 ## Pipeline
 
-The recogniser applies three stages in order; **the first match wins**.
+The recogniser applies four stages in order; **the first match wins**.
 
 | Stage | Description |
 |-------|-------------|
+| 0. **NLP pre-processing** | The third-party [`ingredient-parser-nlp`](https://github.com/nickmvincent/ingredient-parser) library extracts quantity, unit, and core ingredient name from recipe-style strings (e.g. `"500g chicken breast, diced"` → quantity `500`, unit `gram`, core `"chicken breast"`). Only the core name enters stages 1–3; quantity and unit are carried through to the output columns `Qty` / `Unit`. Requires `pip install ingredient-parser-nlp`. When the library is not installed the full input string is used as-is. |
 | 1. **Assumption rules** | If the normalised ingredient text is an exact key in the `assumptions` dict (e.g. `egg → chicken egg`, `milk → cow milk`), substitute the value and continue to stage 2. |
 | 2. **Global exact match** | Look up the (possibly substituted) text in a single alias + food-form index built from **all** types simultaneously. Returns the matched entry's `type`/`subtype` directly. |
 | 3. **Component search** | Applied only when stages 1–2 fail. Sub-steps tried in order: plant prefix stripping (`wild`, `whole`), parenthetical qualifier stripping `base (qualifier)`, global adjective stripping, characteristic stripping loop, trailing-form stripping (e.g. `L. acidophilus bacterial culture`), anatomy standalone match. |
@@ -46,6 +47,19 @@ These are the recognised ingredient categories, their OWL roots used for `--rebu
 The `nutrient` type has dedicated sub-recognisers for vitamins (with letter-pattern matching and "as X" annotation handling), minerals, macronutrients, fatty acids, and bioactives.
 
 The `characteristic` type strips a matched quality/state term from the ingredient string and retries the global exact match on the residual, enabling composite matches such as `"frozen blueberry"` → characteristic:frozen + food:blueberry.
+
+> **Note — entries that span multiple branches:** Some ingredients appear under more than one type because they genuinely belong to overlapping OWL subtrees. For example, yogurt is both a dairy product and a fermented food, so its primary entry carries both types:
+>
+> ```yaml
+> FOODON:00001014:
+>     type:
+>     - fermented
+>     - animal
+>     - dairy
+>     label: yogurt food product
+> ```
+>
+> When a term matches via the global exact-match stage its recorded `type` list is returned as-is, so the report columns will reflect all applicable categories.
 
 ---
 

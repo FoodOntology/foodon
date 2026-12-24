@@ -1254,10 +1254,14 @@ Declaration(Class(obo:FOODON_00005819))
 Declaration(Class(obo:FOODON_00005820))
 Declaration(Class(obo:FOODON_00005821))
 Declaration(Class(obo:FOODON_00005822))
+Declaration(Class(obo:FOODON_00005823))
 Declaration(Class(obo:FOODON_00005824))
 Declaration(Class(obo:FOODON_00005825))
 Declaration(Class(obo:FOODON_00005826))
 Declaration(Class(obo:FOODON_00005827))
+Declaration(Class(obo:FOODON_00005828))
+Declaration(Class(obo:FOODON_00005829))
+Declaration(Class(obo:FOODON_00005830))
 Declaration(Class(obo:FOODON_0002899))
 Declaration(Class(obo:FOODON_02010001))
 Declaration(Class(obo:FOODON_02010014))
@@ -14703,20 +14707,6 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003193 "yofu"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00003193 "soy yogurt"@en)
 SubClassOf(obo:FOODON_00003193 obo:FOODON_00002266)
 
-# Class: obo:FOODON_00003199 (filo)
-
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003199 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003199 "A very thin unleavened dough used for making pastries such as baklava and börek in Middle Eastern and Balkan cuisines. Filo-based pastries are made by layering many sheets of filo brushed with oil or butter; the pastry is then baked."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003199 <http://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003199 wikipedia:Filo)
-AnnotationAssertion(dcterms:date obo:FOODON_00003199 "2019-09-11T23:03:21Z"^^xsd:dateTime)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "fillo"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "filo pastry"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo dough"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00003199 "filo"@en)
-SubClassOf(obo:FOODON_00003199 obo:FOODON_03311552)
-
 # Class: obo:FOODON_00003201 (landjaeger)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003201 obo:IAO_0000122)
@@ -17074,73 +17064,6 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003928 "A pizza food product wh
 AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003928 <https://orcid.org/0000-0001-5275-8866>)
 AnnotationAssertion(dcterms:date obo:FOODON_00003928 "2021-08-06T12:23:03Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:FOODON_00003928 "pizza"@en)
-SubClassOf(obo:FOODON_00003928 obo:FOODON_03310775)
-
-# Class: obo:FOODON_00003929 (margherita pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003929 "A pizza that only has mozzarella and tomato toppings."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003929 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003929 "https://en.wikipedia.org/wiki/Pizza_Margherita"^^xsd:anyURI)
-AnnotationAssertion(dcterms:date obo:FOODON_00003929 "2021-08-09T12:53:11Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00003929 "margherita pizza"@en)
-SubClassOf(obo:FOODON_00003929 obo:FOODON_00003928)
-
-# Class: obo:FOODON_00003930 (hawaiian pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003930 "A pizza made with pineapple and either ham or bacon as toppings."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003930 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003930 "https://en.wikipedia.org/wiki/Hawaiian_pizza"^^xsd:anyURI)
-AnnotationAssertion(dcterms:date obo:FOODON_00003930 "2021-08-09T13:15:27Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00003930 "hawaiian pizza"@en)
-SubClassOf(obo:FOODON_00003930 obo:FOODON_00003928)
-
-# Class: obo:FOODON_00003931 (barbecue pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003931 "A pizza made with cubed or shredded meat tossed with sweet and smoky barbecue sauce, peppers, and onion all covered with cheese."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003931 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(dcterms:date obo:FOODON_00003931 "2021-08-09T13:38:11Z"^^xsd:dateTime)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003931 "barbeque pizza"@en)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003931 "bbq pizza"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00003931 "barbecue pizza"@en)
-SubClassOf(obo:FOODON_00003931 obo:FOODON_00003928)
-SubClassOf(obo:FOODON_00003931 obo:FOODON_03311484)
-
-# Class: obo:FOODON_00003932 (buffalo pizza)
-
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003932 obo:IAO_0000428)
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003932 "A pizza made with chicken, buffalo hot sauce, cheese and onion as pizza toppings."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003932 "https://orcid.org/0000-0001-5275-8866"@en)
-AnnotationAssertion(dcterms:date obo:FOODON_00003932 "2021-08-09T13:50:23Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00003932 "buffalo pizza"@en)
-SubClassOf(obo:FOODON_00003932 obo:FOODON_00003928)
-SubClassOf(obo:FOODON_00003932 obo:FOODON_03311484)
-
-# Class: obo:FOODON_00003933 (four cheese pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003933 "A pizza that is topped with a combination of four kinds of cheese melted together, with or without tomato sauce."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003933 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(dcterms:date obo:FOODON_00003933 "2021-08-09T14:22:17Z"^^xsd:dateTime)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003933 "4 cheese pizza"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00003933 "four cheese pizza"@en)
-SubClassOf(obo:FOODON_00003933 obo:FOODON_00003928)
-
-# Class: obo:FOODON_00003934 (pesto pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003934 "A pizza with pesto sauce and other pizza toppings."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003934 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003934 "https://en.wikipedia.org/wiki/Pesto"^^xsd:anyURI)
-AnnotationAssertion(dcterms:date obo:FOODON_00003934 "2021-08-09T16:30:17Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00003934 "pesto pizza"@en)
-SubClassOf(obo:FOODON_00003934 obo:FOODON_00003928)
-
-# Class: obo:FOODON_00003935 (chicken pesto pizza)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003935 "A pesto pizza made with chicken meat."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003935 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(dcterms:date obo:FOODON_00003935 "2021-08-09T16:31:00Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00003935 "chicken pesto pizza"@en)
-SubClassOf(obo:FOODON_00003935 obo:FOODON_00003934)
-SubClassOf(obo:FOODON_00003935 obo:FOODON_03311484)
 
 # Class: obo:FOODON_00003936 (vegetarian pesto pizza)
 
@@ -18607,6 +18530,7 @@ AnnotationAssertion(dcterms:contributor obo:FOODON_00004721 <https://orcid.org/0
 AnnotationAssertion(dcterms:date obo:FOODON_00004721 "2024-04-01T23:19:56Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:FOODON_00004721 "spelt flour"@en)
 SubClassOf(obo:FOODON_00004721 obo:FOODON_00004434)
+SubClassOf(obo:FOODON_00004721 obo:FOODON_00004510)
 
 # Class: obo:FOODON_00004722 (fresh)
 
@@ -19898,21 +19822,6 @@ AnnotationAssertion(rdfs:label obo:FOODON_00005803 "clam (shell off, raw)"@en)
 SubClassOf(obo:FOODON_00005803 obo:FOODON_00005802)
 SubClassOf(obo:FOODON_00005803 obo:FOODON_03301153)
 
-# Class: obo:FOODON_00005804 (pastry)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005804 "Pastries are a class of foods, often baked or fried, made from sweet or savory doughs."@en)
-AnnotationAssertion(dcterms:contributor obo:FOODON_00005804 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(dcterms:date obo:FOODON_00005804 "2026-07-15T16:32:07Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00005804 "pastry"@en)
-SubClassOf(obo:FOODON_00005804 obo:FOODON_00002125)
-
-# Class: obo:FOODON_00005805 (pastry dough)
-
-AnnotationAssertion(dcterms:contributor obo:FOODON_00005805 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(dcterms:date obo:FOODON_00005805 "2026-07-15T16:33:45Z"^^xsd:dateTime)
-AnnotationAssertion(rdfs:label obo:FOODON_00005805 "pastry dough"@en)
-SubClassOf(obo:FOODON_00005805 obo:FOODON_03311552)
-
 # Class: obo:FOODON_00005806 (piece(s) of plant seed)
 
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005806 "One or more pieces of plant seed."@en)
@@ -21091,10 +21000,6 @@ SubClassOf(obo:FOODON_03301405 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03301409 (black currant jelly)
 
 SubClassOf(obo:FOODON_03301409 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
-# Class: obo:FOODON_03301410 (grain byproduct)
-
-SubClassOf(obo:FOODON_03301410 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411324))
 
 # Class: obo:FOODON_03301496 (milk (vitamin d added))
 
@@ -24338,14 +24243,6 @@ SubClassOf(obo:FOODON_03306964 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03306966 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
 
-# Class: obo:FOODON_03306973 (pizza (pepperoni))
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03306973 "A pizza with pepperoni topping."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_03306973 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_03306973 "https://en.wikipedia.org/wiki/Pepperoni"^^xsd:anyURI)
-AnnotationAssertion(dcterms:date obo:FOODON_03306973 "2021-08-09T12:39:12Z"^^xsd:dateTime)
-SubClassOf(obo:FOODON_03306973 obo:FOODON_00003928)
-
 # Class: obo:FOODON_03306976 (bluefish (raw))
 
 SubClassOf(obo:FOODON_03306976 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_94948))
@@ -24666,7 +24563,7 @@ SubClassOf(obo:FOODON_03307624 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 # Class: obo:FOODON_03307629 (pie crust dough)
 
-SubClassOf(obo:FOODON_03307629 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03307629 "A dough intended for making a pie crust."@en)
 
 # Class: obo:FOODON_03307632 (wafer bar sandwich cookie)
 

@@ -42920,14 +42920,6 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03306970 "SIREN DB annotation:
 * pasteurization by heating FOODON:03470135
 * ingredient: chocolate or cocoa added FOODON:03460231"@en)
 
-# Class: obo:FOODON_03306973 (pizza (pepperoni))
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03306973 "SIREN DB annotation:
-* whole, shape achieved by forming, thickness 0.3-1.5 cm. FOODON:03430140
-* fully heat-treated FOODON:03440014
-* seed, skin removed, germ removed (endosperm) FOODON:03420208
-* ingredient: flavoring, spice or herb added FOODON:03460227"@en)
-
 # Class: obo:FOODON_03306974 (imitation mozzarella cheese (low-moisture, part-skim))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03306974 "SIREN DB annotation:
@@ -73491,7 +73483,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03316289 "SIREN DB annotation:
 * infant or toddler consumer FOODON:03510020
 * dietary claim or use FOODON:03510023"@en)
 
-# Class: obo:FOODON_03316290 (pastry (gluten-free))
+# Class: obo:FOODON_03316290 (gluten-free pastry)
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03316290 "SIREN DB annotation:
 * whole, shape achieved by forming FOODON:03430147
