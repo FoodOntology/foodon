@@ -1262,6 +1262,9 @@ Declaration(Class(obo:FOODON_00005827))
 Declaration(Class(obo:FOODON_00005828))
 Declaration(Class(obo:FOODON_00005829))
 Declaration(Class(obo:FOODON_00005830))
+Declaration(Class(obo:FOODON_00005831))
+Declaration(Class(obo:FOODON_00005832))
+Declaration(Class(obo:FOODON_00005833))
 Declaration(Class(obo:FOODON_0002899))
 Declaration(Class(obo:FOODON_02010001))
 Declaration(Class(obo:FOODON_02010014))
@@ -21474,10 +21477,6 @@ SubClassOf(obo:FOODON_03302462 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03302464 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
 
-# Class: obo:FOODON_03302467 (date nut bar)
-
-SubClassOf(obo:FOODON_03302467 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_42345))
-
 # Class: obo:FOODON_03302472 (butter and egg bread)
 
 SubClassOf(obo:FOODON_03302472 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
@@ -24191,10 +24190,6 @@ SubClassOf(obo:FOODON_03306746 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03306755 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411006))
 
-# Class: obo:FOODON_03306773 (pie crust)
-
-SubClassOf(obo:FOODON_03306773 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
-
 # Class: obo:FOODON_03306841 (papaya juice (canned))
 
 SubClassOf(obo:FOODON_03306841 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_3649))
@@ -24495,10 +24490,6 @@ SubClassOf(obo:FOODON_03307474 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03307477 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
 
-# Class: obo:FOODON_03307479 (toaster pastry)
-
-SubClassOf(obo:FOODON_03307479 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
 # Class: obo:FOODON_03307495 (dairy spread (low calorie))
 
 SubClassOf(obo:FOODON_03307495 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411201))
@@ -24560,10 +24551,6 @@ SubClassOf(obo:FOODON_03307618 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03307624 (pear juice (concentrated, acid-reduced))
 
 SubClassOf(obo:FOODON_03307624 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411344))
-
-# Class: obo:FOODON_03307629 (pie crust dough)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03307629 "A dough intended for making a pie crust."@en)
 
 # Class: obo:FOODON_03307632 (wafer bar sandwich cookie)
 
@@ -27182,10 +27169,6 @@ SubClassOf(obo:FOODON_03310688 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03310689 (cookie dough)
 
 SubClassOf(obo:FOODON_03310689 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
-# Class: obo:FOODON_03310705 (pie crust mix)
-
-SubClassOf(obo:FOODON_03310705 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
 
 # Class: obo:FOODON_03310716 (fish paste (fried))
 

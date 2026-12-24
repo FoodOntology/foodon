@@ -34957,7 +34957,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03305498 "SIREN DB annotation:
 * ingredient: sugar or sugar syrup added FOODON:03460136
 * ingredient: vegetable fat or oil added FOODON:03460263"@en)
 
-# Class: obo:FOODON_03305501 (brewers grains (exhausted))
+# Class: obo:FOODON_03305501 (brewers spent grain (dry))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03305501 "SIREN DB annotation:
 * solid FOODON:03430151
@@ -70069,24 +70069,6 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03315480 "SIREN DB annotation:
 * microbial/enzymatic modification process FOODON:03460119
 * enzymatic modification process FOODON:03460252"@en)
 
-# Class: obo:FOODON_03315481 (spring roll pastry case)
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03315481 "SIREN DB annotation:
-* whole, shape achieved by forming FOODON:03430147
-* seed, skin removed, germ removed (endosperm) FOODON:03420208"@en)
-
-# Class: obo:FOODON_03315482 (wonton pastry (case))
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03315482 "SIREN DB annotation:
-* whole, shape achieved by forming FOODON:03430147
-* part of plant FOODON:03420174"@en)
-
-# Class: obo:FOODON_03315483 (ziao-z pastry (case))
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03315483 "SIREN DB annotation:
-* whole, shape achieved by forming FOODON:03430147
-* part of plant FOODON:03420174"@en)
-
 # Class: obo:FOODON_03315487 (tsukudani)
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03315487 "SIREN DB annotation:
@@ -77237,7 +77219,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03316935 "SIREN DB annotation:
 * preservation by salting FOODON:03470103
 * ingredient: salt added FOODON:03460367"@en)
 
-# Class: obo:FOODON_03316937 (coffee bean (decaffeinated, roasted))
+# Class: obo:FOODON_03316937 (coffee bean (decaffeinated, roasted, medium-ground))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03316937 "SIREN DB annotation:
 * medium ground FOODON:03430117
@@ -79357,7 +79339,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03317351 "SIREN DB annotation:
 * skeletal meat part FOODON:03420175
 * curing or aging process FOODON:03460253"@en)
 
-# Class: obo:FOODON_03317353 (pie dough (fresh))
+# Class: obo:FOODON_03317353 (pie crust dough (fresh))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03317353 "SIREN DB annotation:
 * semisolid FOODON:03430144
@@ -79559,7 +79541,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03317392 "SIREN DB annotation:
 * alcohol fermentation process FOODON:03460232
 * preservation by fermentation FOODON:03470104"@en)
 
-# Class: obo:FOODON_03317394 (coffee bean (roasted, decaffeinated))
+# Class: obo:FOODON_03317394 (coffee bean (decaffeinated, roasted))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03317394 "SIREN DB annotation:
 * fully heat-treated FOODON:03440014

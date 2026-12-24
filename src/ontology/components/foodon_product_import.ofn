@@ -2481,6 +2481,9 @@ Declaration(Class(obo:FOODON_00005823))
 Declaration(Class(obo:FOODON_00005828))
 Declaration(Class(obo:FOODON_00005829))
 Declaration(Class(obo:FOODON_00005830))
+Declaration(Class(obo:FOODON_00005831))
+Declaration(Class(obo:FOODON_00005832))
+Declaration(Class(obo:FOODON_00005833))
 Declaration(Class(obo:FOODON_0002000))
 Declaration(Class(obo:FOODON_02000403))
 Declaration(Class(obo:FOODON_02000405))
@@ -14482,8 +14485,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00001212 "A bakery food product c
 AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00001212 <http://en.wikipedia.org/wiki/Pastry>)
 AnnotationAssertion(rdfs:label obo:FOODON_00001212 "pastry food product"@en)
 SubClassOf(obo:FOODON_00001212 obo:FOODON_00001626)
-SubClassOf(obo:FOODON_00001212 obo:FOODON_00003395)
-SubClassOf(obo:FOODON_00001212 ObjectSomeValuesFrom(obo:FOODON_00002420 obo:FOODON_00001210))
+SubClassOf(obo:FOODON_00001212 obo:FOODON_03316579)
 
 # Class: obo:FOODON_00001214 (candy food product)
 
@@ -18608,9 +18610,12 @@ SubClassOf(obo:FOODON_00002113 obo:FOODON_00001248)
 
 # Class: obo:FOODON_00002114 (pie food product)
 
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002114 "A grain based bakery food product which is a pie or is a pre-cursor product used to make a pie."@en)
+AnnotationAssertion(dcterms:contributor obo:FOODON_00002114 <https://orcid.org/0000-0002-8844-9165>)
+AnnotationAssertion(rdfs:comment obo:FOODON_00002114 "This definition now encompasses non-wheat and glutten-free crusts."@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00002114 "pie food product"@en)
 SubClassOf(obo:FOODON_00002114 obo:FOODON_00001180)
-SubClassOf(obo:FOODON_00002114 obo:FOODON_00002347)
+SubClassOf(obo:FOODON_00002114 obo:FOODON_00001917)
 SubClassOf(obo:FOODON_00002114 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:BFO_0000051 obo:FOODON_03306766) ObjectSomeValuesFrom(obo:BFO_0000051 obo:FOODON_03306773) ObjectSomeValuesFrom(obo:RO_0000086 obo:FOODON_00002407)))
 SubClassOf(obo:FOODON_00002114 ObjectSomeValuesFrom(obo:RO_0002353 obo:FOODON_03460207))
 
@@ -18690,9 +18695,11 @@ AnnotationAssertion(rdfs:label obo:FOODON_00002129 "plant based meat product ana
 EquivalentClasses(obo:FOODON_00002129 ObjectIntersectionOf(obo:FOODON_00002027 obo:FOODON_03316579))
 SubClassOf(obo:FOODON_00002129 obo:FOODON_03316579)
 
-# Class: obo:FOODON_00002130 (plant based pastry food product)
+# Class: obo:FOODON_00002130 (vegetarian pastry food product)
 
-AnnotationAssertion(rdfs:label obo:FOODON_00002130 "plant based pastry food product"@en)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002130 "A pastry food product that does not include animal meat or seafood ingredients, but may contain dairy and egg ingredients."@en)
+AnnotationAssertion(rdfs:comment obo:FOODON_00002130 "This was previously labeled \"plant based pastry food product\" but that name was not informative insofar as all pastry is plant based; the label has been tuned to be clearer."@en)
+AnnotationAssertion(rdfs:label obo:FOODON_00002130 "vegetarian pastry food product"@en)
 SubClassOf(obo:FOODON_00002130 obo:FOODON_00002125)
 
 # Class: obo:FOODON_00002131 (plant based refined or partially-refined food product)
@@ -25620,10 +25627,10 @@ AnnotationAssertion(dcterms:date obo:FOODON_00003198 "2019-09-11T22:54:42Z"^^xsd
 AnnotationAssertion(rdfs:label obo:FOODON_00003198 "shea nut (raw)"@en)
 SubClassOf(obo:FOODON_00003198 obo:FOODON_00003736)
 
-# Class: obo:FOODON_00003199 (filo)
+# Class: obo:FOODON_00003199 (filo pastry dough)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00003199 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003199 "A very thin unleavened pastry dough used for making pastries such as baklava and börek in Middle Eastern and Balkan cuisines. Filo-based pastries are made by layering many sheets of filo brushed with oil or butter; the pastry is then baked."@en)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00003199 "A very thin unleavened pastry dough used in layers brushed with oil or butter to surround or cover sweet or savory fillings."@en)
 AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00003199 <http://orcid.org/0000-0002-8844-9165>)
 AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00003199 wikipedia:Filo)
 AnnotationAssertion(dcterms:date obo:FOODON_00003199 "2019-09-11T23:03:21Z"^^xsd:dateTime)
@@ -25631,7 +25638,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "fillo"@en)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "filo pastry"@en)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo"@en)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003199 "phyllo dough"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00003199 "filo"@en)
+AnnotationAssertion(rdfs:label obo:FOODON_00003199 "filo pastry dough"@en)
 SubClassOf(obo:FOODON_00003199 obo:FOODON_00005805)
 
 # Class: obo:FOODON_00003200 (soy cream)
@@ -26133,6 +26140,7 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003254 "mille-feuille"
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00003254 "millefeuille"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00003254 "mille-feuille pastry"@en)
 SubClassOf(obo:FOODON_00003254 obo:FOODON_00002347)
+SubClassOf(obo:FOODON_00003254 obo:FOODON_00005804)
 
 # Class: obo:FOODON_00003255 (mascarpone)
 
@@ -29314,6 +29322,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005805 "A dough which is unleav
 AnnotationAssertion(dcterms:contributor obo:FOODON_00005805 <https://orcid.org/0000-0002-8844-9165>)
 AnnotationAssertion(dcterms:date obo:FOODON_00005805 "2026-07-15T16:33:45Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:FOODON_00005805 "pastry dough"@en)
+SubClassOf(obo:FOODON_00005805 obo:FOODON_00001212)
 SubClassOf(obo:FOODON_00005805 obo:FOODON_03311552)
 
 # Class: obo:FOODON_00005823 (gluten-free dough)
@@ -29351,6 +29360,35 @@ AnnotationAssertion(rdfs:label obo:FOODON_00005830 "brewers spent grain"@en)
 SubClassOf(obo:FOODON_00005830 obo:FOODON_00001093)
 SubClassOf(obo:FOODON_00005830 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03301941))
 SubClassOf(obo:FOODON_00005830 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03315693))
+
+# Class: obo:FOODON_00005831 (puff pastry dough)
+
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005831 obo:IAO_0000122)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005831 "An unleavened pastry dough which is laminated dough folded with butter that puffs up into airy layers from steam when baked."@en)
+AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00005831 wikipedia:Puff_pastry)
+AnnotationAssertion(dcterms:contributor obo:FOODON_00005831 <https://orcid.org/0000-0002-8844-9165>)
+AnnotationAssertion(dcterms:date obo:FOODON_00005831 "2026-12-24T18:48:20Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:FOODON_00005831 "puff pastry dough"@en)
+SubClassOf(obo:FOODON_00005831 obo:FOODON_00005805)
+
+# Class: obo:FOODON_00005832 (choux pastry dough)
+
+AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00005832 obo:IAO_0000122)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005832 "A light pastry dough with water, butter, flour, and eggs, used for puffs and éclairs. It is initially mixed and heated on the stove, and then baked."@en)
+AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00005832 wikipedia:Choux_pastry)
+AnnotationAssertion(dcterms:contributor obo:FOODON_00005832 <https://orcid.org/0000-0002-8844-9165>)
+AnnotationAssertion(dcterms:date obo:FOODON_00005832 "2026-12-24T18:53:23Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:FOODON_00005832 "choux pastry dough"@en)
+SubClassOf(obo:FOODON_00005832 obo:FOODON_00005805)
+
+# Class: obo:FOODON_00005833 (shortcrust pastry dough)
+
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00005833 "A pastry dough with high fat content which produces a tender, crumbly crust."@en)
+AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00005833 wikipedia:Shortcrust_pastry)
+AnnotationAssertion(dcterms:contributor obo:FOODON_00005833 <https://orcid.org/0000-0002-8844-9165>)
+AnnotationAssertion(dcterms:date obo:FOODON_00005833 "2026-12-24T19:02:18Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:FOODON_00005833 "shortcrust pastry dough"@en)
+SubClassOf(obo:FOODON_00005833 obo:FOODON_00005805)
 
 # Class: obo:FOODON_02020155 (chicken egg white)
 
@@ -37731,6 +37769,7 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03302467 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03302467 siren:F2467)
 AnnotationAssertion(rdfs:label obo:FOODON_03302467 "date nut bar"@en)
 SubClassOf(obo:FOODON_03302467 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03302467 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03301246))
 SubClassOf(obo:FOODON_03302467 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400203))
 
 # Class: obo:FOODON_03302470 (rye crispbread)
@@ -55531,7 +55570,7 @@ SubClassOf(obo:FOODON_03305897 obo:FOODON_00001864)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03305899 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03305899 siren:F5899)
 AnnotationAssertion(rdfs:label obo:FOODON_03305899 "jelly roll"@en)
-SubClassOf(obo:FOODON_03305899 obo:FOODON_00002130)
+SubClassOf(obo:FOODON_03305899 obo:FOODON_00001278)
 SubClassOf(obo:FOODON_03305899 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400202))
 
 # Class: obo:FOODON_03305951 (fruit jelly made from hard cider)
@@ -63720,7 +63759,7 @@ SubClassOf(obo:FOODON_03307478 obo:FOODON_00001123)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03307479 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03307479 siren:F7479)
 AnnotationAssertion(rdfs:label obo:FOODON_03307479 "toaster pastry"@en)
-SubClassOf(obo:FOODON_03307479 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03307479 obo:FOODON_00005804)
 SubClassOf(obo:FOODON_03307479 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03307480 (milk (powdered, soft curd))
@@ -64374,11 +64413,11 @@ SubClassOf(obo:FOODON_03307628 obo:FOODON_00002485)
 
 # Class: obo:FOODON_03307629 (pie crust dough)
 
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03307629 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03307629 obo:IAO_0000122)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03307629 "A dough intended for making a pie crust."@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03307629 siren:F7629)
 AnnotationAssertion(rdfs:label obo:FOODON_03307629 "pie crust dough"@en)
 SubClassOf(obo:FOODON_03307629 obo:FOODON_00005805)
-SubClassOf(obo:FOODON_03307629 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411312))
 SubClassOf(obo:FOODON_03307629 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400160))
 
 # Class: obo:FOODON_03307630 (apple (evaporated))
@@ -82496,7 +82535,7 @@ SubClassOf(obo:FOODON_03311378 obo:FOODON_03301585)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03311379 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311379 siren:F11379)
 AnnotationAssertion(rdfs:label obo:FOODON_03311379 "chocolate eclair (frozen)"@en)
-SubClassOf(obo:FOODON_03311379 obo:FOODON_00002130)
+SubClassOf(obo:FOODON_03311379 obo:FOODON_03311040)
 SubClassOf(obo:FOODON_03311379 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400202))
 
 # Class: obo:FOODON_03311380 (peanut butter sandwich (freeze-dried))
@@ -87972,12 +88011,12 @@ AnnotationAssertion(rdfs:label obo:FOODON_03315480 "shiu my pastry case"@en)
 SubClassOf(obo:FOODON_03315480 obo:FOODON_00002347)
 SubClassOf(obo:FOODON_03315480 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400107))
 
-# Class: obo:FOODON_03315481 (spring roll pastry case)
+# Class: obo:FOODON_03315481 (spring roll pastry (case))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315481 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315481 siren:F15481)
-AnnotationAssertion(rdfs:label obo:FOODON_03315481 "spring roll pastry case"@en)
-SubClassOf(obo:FOODON_03315481 obo:FOODON_00002347)
+AnnotationAssertion(rdfs:label obo:FOODON_03315481 "spring roll pastry (case)"@en)
+SubClassOf(obo:FOODON_03315481 obo:FOODON_00005805)
 SubClassOf(obo:FOODON_03315481 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400107))
 
 # Class: obo:FOODON_03315482 (wonton pastry (case))
@@ -87986,7 +88025,7 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315482 obo:IAO_0000122)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315482 siren:F15482)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_03315482 "wonton wrapper"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_03315482 "wonton pastry (case)"@en)
-SubClassOf(obo:FOODON_03315482 obo:FOODON_00001212)
+SubClassOf(obo:FOODON_03315482 obo:FOODON_00005805)
 SubClassOf(obo:FOODON_03315482 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400108))
 
 # Class: obo:FOODON_03315483 (ziao-z pastry (case))
@@ -87994,7 +88033,7 @@ SubClassOf(obo:FOODON_03315482 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315483 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315483 siren:F15483)
 AnnotationAssertion(rdfs:label obo:FOODON_03315483 "ziao-z pastry (case)"@en)
-SubClassOf(obo:FOODON_03315483 obo:FOODON_00001212)
+SubClassOf(obo:FOODON_03315483 obo:FOODON_00005805)
 SubClassOf(obo:FOODON_03315483 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400108))
 
 # Class: obo:FOODON_03315484 (flour paste for confectioneries)
@@ -92065,7 +92104,7 @@ SubClassOf(obo:FOODON_03316289 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03316290 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03316290 siren:F16290)
 AnnotationAssertion(rdfs:label obo:FOODON_03316290 "gluten-free pastry"@en)
-SubClassOf(obo:FOODON_03316290 obo:FOODON_00005804)
+SubClassOf(obo:FOODON_03316290 obo:FOODON_00005805)
 SubClassOf(obo:FOODON_03316290 obo:FOODON_00005823)
 SubClassOf(obo:FOODON_03316290 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400202))
 
@@ -98217,12 +98256,13 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03317351 siren:F17351)
 AnnotationAssertion(rdfs:label obo:FOODON_03317351 "poultry product (cured)"@en)
 SubClassOf(obo:FOODON_03317351 obo:FOODON_00002167)
 
-# Class: obo:FOODON_03317353 (pie dough (fresh))
+# Class: obo:FOODON_03317353 (pie crust dough (fresh))
 
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03317353 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03317353 obo:IAO_0000122)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03317353 "Pie crust dough which has been freshly made"@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03317353 siren:F17353)
-AnnotationAssertion(rdfs:label obo:FOODON_03317353 "pie dough (fresh)"@en)
-SubClassOf(obo:FOODON_03317353 obo:FOODON_00005805)
+AnnotationAssertion(rdfs:label obo:FOODON_03317353 "pie crust dough (fresh)"@en)
+SubClassOf(obo:FOODON_03317353 obo:FOODON_03307629)
 
 # Class: obo:FOODON_03317355 (muscle tissue (raw))
 
