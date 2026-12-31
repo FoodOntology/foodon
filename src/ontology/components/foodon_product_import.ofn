@@ -12805,6 +12805,7 @@ Declaration(Class(obo:NCBITaxon_4565))
 Declaration(Class(obo:NCBITaxon_4567))
 Declaration(Class(obo:NCBITaxon_4577))
 Declaration(Class(obo:NCBITaxon_45949))
+Declaration(Class(obo:NCBITaxon_4615))
 Declaration(Class(obo:NCBITaxon_4640))
 Declaration(Class(obo:NCBITaxon_4672))
 Declaration(Class(obo:NCBITaxon_4682))
@@ -18672,7 +18673,6 @@ SubClassOf(obo:FOODON_00002122 obo:FOODON_00001635)
 
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002125 "A bakery food product made without animal or seafood ingredients but which may include egg or milk-based ingredients."@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00002125 "lacto-ovo vegetarian bakery food product"@en)
-EquivalentClasses(obo:FOODON_00002125 ObjectIntersectionOf(obo:FOODON_00001626 obo:FOODON_03316579))
 SubClassOf(obo:FOODON_00002125 obo:FOODON_00001626)
 SubClassOf(obo:FOODON_00002125 obo:FOODON_03316579)
 
@@ -31052,6 +31052,7 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03301276 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03301276 siren:F1276)
 AnnotationAssertion(rdfs:label obo:FOODON_03301276 "pineapple juice (liquid)"@en)
 SubClassOf(obo:FOODON_03301276 obo:FOODON_00002120)
+SubClassOf(obo:FOODON_03301276 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03301831))
 
 # Class: obo:FOODON_03301277 (wheat (polished))
 
@@ -42808,6 +42809,7 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03303558 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03303558 siren:F3558)
 AnnotationAssertion(rdfs:label obo:FOODON_03303558 "pineapple juice (concentrated)"@en)
 SubClassOf(obo:FOODON_03303558 obo:FOODON_00002120)
+SubClassOf(obo:FOODON_03303558 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
 
 # Class: obo:FOODON_03303559 (citrus pulpwash solids)
 
@@ -48511,7 +48513,7 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03304644 siren:F4644)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_03304644 "fruit"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_03304644 "fruit (raw)"@en)
 EquivalentClasses(obo:FOODON_03304644 ObjectIntersectionOf(obo:PO_0009001 ObjectSomeValuesFrom(obo:RO_0000053 obo:FOODON_00004348)))
-SubClassOf(obo:FOODON_03304644 obo:FOODON_00002454)
+SubClassOf(obo:FOODON_03304644 obo:FOODON_03311126)
 
 # Class: obo:FOODON_03304645 (chocolate bar (rum- and butter-filled))
 
@@ -94593,7 +94595,7 @@ SubClassOf(obo:FOODON_03316723 obo:FOODON_03306363)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03316724 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03316724 siren:F16724)
 AnnotationAssertion(rdfs:label obo:FOODON_03316724 "pineapple juice (concentrated, with preservatives)"@en)
-SubClassOf(obo:FOODON_03316724 obo:FOODON_00002120)
+SubClassOf(obo:FOODON_03316724 obo:FOODON_03303558)
 
 # Class: obo:FOODON_03316725 (blue-veined cow milk cheese)
 

@@ -17643,7 +17643,6 @@ SubClassOf(obo:FOODON_00004290 obo:FOODON_03530005)
 
 AnnotationAssertion(dcterms:contributor obo:FOODON_00004291 <https://orcid.org/0000-0001-5275-8866>)
 AnnotationAssertion(dcterms:date obo:FOODON_00004291 "2022-08-24T11:51:23Z"^^xsd:dateTime)
-SubClassOf(obo:FOODON_00004291 obo:FOODON_00002645)
 
 # Class: obo:FOODON_00004292 (feeder cow)
 
@@ -20945,10 +20944,6 @@ SubClassOf(obo:FOODON_03301229 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03301253 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_78511))
 
-# Class: obo:FOODON_03301276 (pineapple juice (liquid))
-
-SubClassOf(obo:FOODON_03301276 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
-
 # Class: obo:FOODON_03301294 (pear juice)
 
 SubClassOf(obo:FOODON_03301294 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411344))
@@ -22158,10 +22153,6 @@ SubClassOf(obo:FOODON_03303545 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03303549 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411201))
 
-# Class: obo:FOODON_03303558 (pineapple juice (concentrated))
-
-SubClassOf(obo:FOODON_03303558 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
-
 # Class: obo:FOODON_03303564 (pyracantha berry jelly)
 
 SubClassOf(obo:FOODON_03303564 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
@@ -22938,10 +22929,6 @@ SubClassOf(obo:FOODON_03304850 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03304852 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411140))
 
-# Class: obo:FOODON_03304861 (pineapple juice (strained))
-
-SubClassOf(obo:FOODON_03304861 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
-
 # Class: obo:FOODON_03304873 (papaya seed (dried))
 
 SubClassOf(obo:FOODON_03304873 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_3649))
@@ -23211,10 +23198,6 @@ SubClassOf(obo:FOODON_03305220 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03305221 (fudge powder)
 
 SubClassOf(obo:FOODON_03305221 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
-# Class: obo:FOODON_03305240 (pineapple juice (unsweetened))
-
-SubClassOf(obo:FOODON_03305240 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
 
 # Class: obo:FOODON_03305242 (pineapple jam)
 
@@ -23552,10 +23535,6 @@ SubClassOf(obo:FOODON_03305729 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03305730 (cheese and parsley spread)
 
 SubClassOf(obo:FOODON_03305730 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411201))
-
-# Class: obo:FOODON_03305750 (pineapple juice (canned))
-
-SubClassOf(obo:FOODON_03305750 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
 
 # Class: obo:FOODON_03305757 (raspberry juice)
 
@@ -23913,10 +23892,6 @@ EquivalentClasses(obo:FOODON_03306148 ObjectIntersectionOf(obo:FOODON_00001641 O
 # Class: obo:FOODON_03306214 (confectioner's glaze)
 
 SubClassOf(obo:FOODON_03306214 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
-# Class: obo:FOODON_03306221 (pineapple juice (deionized))
-
-SubClassOf(obo:FOODON_03306221 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
 
 # Class: obo:FOODON_03306231 (marzipan cookie)
 
@@ -27966,14 +27941,6 @@ SubClassOf(obo:FOODON_03315844 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 
 SubClassOf(obo:FOODON_03315892 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411269))
 
-# Class: obo:FOODON_03315905 (pineapple juice blended with other fruit juices)
-
-SubClassOf(obo:FOODON_03315905 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
-
-# Class: obo:FOODON_03315909 (pineapple juice (reconstituted))
-
-SubClassOf(obo:FOODON_03315909 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
-
 # Class: obo:FOODON_03315917 (food (dried, powdered))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315917 obo:IAO_0000428)
@@ -28321,10 +28288,6 @@ SubClassOf(obo:FOODON_03316706 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03
 # Class: obo:FOODON_03316707 (cocoa butter confectionery)
 
 SubClassOf(obo:FOODON_03316707 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411012))
-
-# Class: obo:FOODON_03316724 (pineapple juice (concentrated, with preservatives))
-
-SubClassOf(obo:FOODON_03316724 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4615))
 
 # Class: obo:FOODON_03316734 (hake fillet (quick-frozen))
 
