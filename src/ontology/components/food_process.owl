@@ -2784,12 +2784,6 @@ AnnotationAssertion(rdfs:label obo:FOODON_03306255 "toast"@en)
 SubClassOf(obo:FOODON_03306255 obo:FOODON_00002659)
 SubClassOf(obo:FOODON_03306255 obo:FOODON_03316433)
 
-# Class: obo:FOODON_03306773 (pie crust)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03306773 "A thin shell made of pastry dough shaped in the form of a pie plate."@en)
-AnnotationAssertion(rdfs:label obo:FOODON_03306773 "pie crust"@en)
-SubClassOf(obo:FOODON_03306773 obo:FOODON_00001626)
-
 # Class: obo:FOODON_03307052 (food (deep-fried))
 
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03307052 "Food material that has undegone deep-frying."@en)
@@ -2816,13 +2810,6 @@ SubClassOf(obo:FOODON_03310311 obo:FOODON_00002645)
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03311126 "Food material which is raw."@en)
 AnnotationAssertion(rdfs:label obo:FOODON_03311126 "food (raw)"@en)
 SubClassOf(obo:FOODON_03311126 obo:FOODON_00002454)
-
-# Class: obo:FOODON_03311631 (baked good)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03311631 "Food material which has undergone baking."@en)
-AnnotationAssertion(rdfs:comment obo:FOODON_03311631 "How to distinguish from food (baked)?"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_03311631 "baked good"@en)
-SubClassOf(obo:FOODON_03311631 obo:FOODON_00001626)
 
 # Class: obo:FOODON_03316043 (food (heat-treated))
 

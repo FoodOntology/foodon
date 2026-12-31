@@ -12607,12 +12607,6 @@ EquivalentClasses(obo:FOODON_00001568 ObjectIntersectionOf(obo:FOODON_00001714 O
 
 SubClassOf(obo:FOODON_00001578 obo:FOODON_02022610)
 
-# Class: obo:FOODON_00001626 (bakery food product)
-
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00001626 "A prepared food product which is of a category provided by a bakery, or an ingredient thereof."@en)
-AnnotationAssertion(rdfs:label obo:FOODON_00001626 "bakery food product"@en)
-SubClassOf(obo:FOODON_00001626 obo:FOODON_00001002)
-
 # Class: obo:FOODON_00001702 (cauliflower (pickled) food product)
 
 EquivalentClasses(obo:FOODON_00001702 ObjectIntersectionOf(obo:FOODON_00001182 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411094)))
@@ -95030,14 +95024,6 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002684 "Mustard greens are leav
 AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00002684 <https://orcid.org/0000-0002-8844-9165>)
 AnnotationAssertion(dcterms:date obo:FOODON_00002684 "2019-06-27T08:09:44Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:FOODON_00002684 "mustard greens"@en)
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00002711 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002711 "A cracker is a flat, dry baked food typically made with flour. In UK English, crackers are sometimes called water biscuits, savoury biscuits or biscuits."@en)
-AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00002711 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00002711 "https://en.wikipedia.org/wiki/Cracker_(food)"^^xsd:anyURI)
-AnnotationAssertion(dcterms:date obo:FOODON_00002711 "2019-06-27T23:36:40Z"^^xsd:dateTime)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00002711 "savoury biscuit"@en-br)
-AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00002711 "water biscuit"@en-br)
-AnnotationAssertion(rdfs:label obo:FOODON_00002711 "cracker"@en)
 AnnotationAssertion(Annotation(dcterms:license "CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)") Annotation(dcterms:rightsHolder "Obsidian Soul") schema:image obo:FOODON_00002957 <https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cymbopogon_citratus_leaves.jpg/640px-Cymbopogon_citratus_leaves.jpg>)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00002960 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00002960 <http://orcid.org/0000-0002-8844-9165>)
@@ -95476,7 +95462,6 @@ AnnotationAssertion(obo:IAO_0000119 obo:FOODON_03303835 "https://dairyprocessing
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03305145 "A farm-produced crop, usually fruit or vegetable, that is fresh and in the same state as where and when it was harvested."@en)
 AnnotationAssertion(obo:IAO_0000119 obo:FOODON_03305145 "https://en.wikipedia.org/wiki/Produce"@en)
 AnnotationAssertion(dcterms:contributor obo:FOODON_03305145 <https://orcid.org/0000-0001-5275-8866>)
-AnnotationAssertion(obo:IAO_0000116 obo:FOODON_03306543 "Damion Dooley's note: is this a valid product type?"@en)
 AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_03308391 "fish meat"@en)
 AnnotationAssertion(rdfs:comment obo:FOODON_03308820 "Damion Dooley's note: this is an ambiguous term that needs resolution.  Is it a species of shrimp or shrimp presented in spring water?
 
@@ -95936,8 +95921,6 @@ AnnotationAssertion(dcterms:date obo:FOODON_03601014 "2022-10-20T17:11:49.301Z"^
 AnnotationAssertion(dcterms:date obo:FOODON_03601015 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:date obo:FOODON_03601016 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:date obo:FOODON_03601017 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:date obo:FOODON_03601019 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:date obo:FOODON_03601020 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:date obo:FOODON_03601021 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:date obo:FOODON_03601023 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:date obo:FOODON_03601024 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)

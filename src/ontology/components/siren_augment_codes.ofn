@@ -17724,7 +17724,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03302521 "SIREN DB annotation:
 * pasteurization by heating FOODON:03470135
 * ingredient: flavoring or spice extract or concentrate added FOODON:03460100"@en)
 
-# Class: obo:FOODON_03302522 (butter-flavored bakery product)
+# Class: obo:FOODON_03302522 (bakery product (butter-flavored))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03302522 "SIREN DB annotation:
 * whole, shape achieved by forming FOODON:03430147
@@ -40525,14 +40525,6 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03306542 "SIREN DB annotation:
 * ingredient: grain added FOODON:03460152
 * ingredient: sucrose added FOODON:03460158"@en)
 
-# Class: obo:FOODON_03306543 (wiesbadner tartlet)
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03306543 "SIREN DB annotation:
-* whole, shape achieved by forming, thickness 1.5-7 cm. FOODON:03430105
-* food filling process FOODON:03460207
-* ingredient: grain added FOODON:03460152
-* ingredient: sucrose added FOODON:03460158"@en)
-
 # Class: obo:FOODON_03306545 (meat (canned))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03306545 "SIREN DB annotation:
@@ -41764,7 +41756,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03306765 "SIREN DB annotation:
 AnnotationAssertion(rdfs:comment obo:FOODON_03306766 "SIREN DB annotation:
 * ingredient: sugar or sugar syrup added FOODON:03460136"@en)
 
-# Class: obo:FOODON_03306768 (cheese pie)
+# Class: obo:FOODON_03306768 (cheese pie (baked))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03306768 "SIREN DB annotation:
 * whole, shape achieved by forming, thickness 1.5-7 cm. FOODON:03430105
@@ -41867,7 +41859,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03306780 "SIREN DB annotation:
 * fruit, peel present, core, pit or seed removed FOODON:03420139
 * ingredient: sugar or sugar syrup added FOODON:03460136"@en)
 
-# Class: obo:FOODON_03306781 (pecan pie)
+# Class: obo:FOODON_03306781 (pecan pie (baked))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03306781 "SIREN DB annotation:
 * whole, shape achieved by forming, thickness 1.5-7 cm. FOODON:03430105
@@ -55205,7 +55197,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03309485 "SIREN DB annotation:
 * not heat-treated FOODON:03440003
 * root, tuber or bulb FOODON:03420238"@en)
 
-# Class: obo:FOODON_03309486 (squash pie)
+# Class: obo:FOODON_03309486 (squash pie (baked))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03309486 "SIREN DB annotation:
 * whole, shape achieved by forming, thickness 1.5-7 cm. FOODON:03430105
@@ -59916,7 +59908,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03310499 "SIREN DB annotation:
 * milk (mammary secretion) UBERON:0001913
 * pasteurization by heating FOODON:03470135"@en)
 
-# Class: obo:FOODON_03310541 (tuna pot pie)
+# Class: obo:FOODON_03310541 (tuna pot pie (baked))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03310541 "SIREN DB annotation:
 * whole, shape achieved by forming FOODON:03430147
@@ -66508,7 +66500,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03311628 "SIREN DB annotation:
 * beverage base, liquid FOODON:03530091
 * fruit part FOODON:03420167"@en)
 
-# Class: obo:FOODON_03311630 (baking mix)
+# Class: obo:FOODON_03311630 (grain based baking mix)
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03311630 "SIREN DB annotation:
 * finely ground FOODON:03430106
@@ -66516,12 +66508,6 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03311630 "SIREN DB annotation:
 * seed, skin present, germ present FOODON:03420133
 * water removal process FOODON:03460138
 * preservation by dehydration or drying FOODON:03470116"@en)
-
-# Class: obo:FOODON_03311631 (baked good)
-
-AnnotationAssertion(rdfs:comment obo:FOODON_03311631 "SIREN DB annotation:
-* fully heat-treated FOODON:03440014
-* food baking process FOODON:03450005"@en)
 
 # Class: obo:FOODON_03311632 (cake yellow)
 
@@ -67817,7 +67803,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03312034 "SIREN DB annotation:
 * lactic acid-other agent fermentation process FOODON:03460107
 * curing or aging process FOODON:03460253"@en)
 
-# Class: obo:FOODON_03312035 (bread product)
+# Class: obo:FOODON_03312035 (wheat bread product)
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03312035 "SIREN DB annotation:
 * whole, shape achieved by forming FOODON:03430147
@@ -74395,7 +74381,7 @@ AnnotationAssertion(rdfs:comment obo:FOODON_03316464 "SIREN DB annotation:
 * water removal process FOODON:03460138
 * preservation by dehydration or drying FOODON:03470116"@en)
 
-# Class: obo:FOODON_03316465 (bakery good (lye treated))
+# Class: obo:FOODON_03316465 (bakery product (lye treated))
 
 AnnotationAssertion(rdfs:comment obo:FOODON_03316465 "SIREN DB annotation:
 * solid FOODON:03430151

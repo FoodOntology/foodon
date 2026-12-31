@@ -12533,6 +12533,7 @@ Declaration(Class(obo:FOODON_03430152))
 Declaration(Class(obo:FOODON_03440003))
 Declaration(Class(obo:FOODON_03440014))
 Declaration(Class(obo:FOODON_03450002))
+Declaration(Class(obo:FOODON_03450005))
 Declaration(Class(obo:FOODON_03450014))
 Declaration(Class(obo:FOODON_03460169))
 Declaration(Class(obo:FOODON_03460177))
@@ -15761,6 +15762,9 @@ SubClassOf(obo:FOODON_00001625 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_00
 
 # Class: obo:FOODON_00001626 (bakery food product)
 
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00001626 "A prepared food product which is of a category provided by a bakery, or an ingredient thereof."@en)
+AnnotationAssertion(rdfs:label obo:FOODON_00001626 "bakery food product"@en)
+SubClassOf(obo:FOODON_00001626 obo:FOODON_00001002)
 SubClassOf(obo:FOODON_00001626 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
 # Class: obo:FOODON_00001627 (bamboo food product)
@@ -18615,8 +18619,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002114 "A grain based bakery fo
 AnnotationAssertion(dcterms:contributor obo:FOODON_00002114 <https://orcid.org/0000-0002-8844-9165>)
 AnnotationAssertion(rdfs:comment obo:FOODON_00002114 "This definition now encompasses non-wheat and glutten-free crusts."@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00002114 "pie food product"@en)
-SubClassOf(obo:FOODON_00002114 obo:FOODON_00001180)
-SubClassOf(obo:FOODON_00002114 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_00002114 obo:FOODON_00001626)
 SubClassOf(obo:FOODON_00002114 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:BFO_0000051 obo:FOODON_03306766) ObjectSomeValuesFrom(obo:BFO_0000051 obo:FOODON_03306773) ObjectSomeValuesFrom(obo:RO_0000086 obo:FOODON_00002407)))
 SubClassOf(obo:FOODON_00002114 ObjectSomeValuesFrom(obo:RO_0002353 obo:FOODON_03460207))
 
@@ -18702,6 +18705,7 @@ SubClassOf(obo:FOODON_00002129 obo:FOODON_03316579)
 AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002130 "A lacto-ovo vegetarian bakery food product which is a pastry that may contain dairy and egg ingredients."@en)
 AnnotationAssertion(rdfs:comment obo:FOODON_00002130 "This was previously labeled \"plant based pastry food product\" but that name was not informative insofar as all pastry is plant based; the label has been tuned to be clearer."@en)
 AnnotationAssertion(rdfs:label obo:FOODON_00002130 "lacto-ovo vegetarian pastry food product"@en)
+SubClassOf(obo:FOODON_00002130 obo:FOODON_00001212)
 SubClassOf(obo:FOODON_00002130 obo:FOODON_00002125)
 
 # Class: obo:FOODON_00002131 (plant based refined or partially-refined food product)
@@ -20686,6 +20690,7 @@ SubClassOf(obo:FOODON_00002475 ObjectSomeValuesFrom(obo:FOODON_00002420 obo:FOOD
 # Class: obo:FOODON_00002476 (pie)
 
 AnnotationAssertion(rdfs:label obo:FOODON_00002476 "pie"@en)
+SubClassOf(obo:FOODON_00002476 obo:FOODON_00001180)
 SubClassOf(obo:FOODON_00002476 obo:FOODON_00002114)
 SubClassOf(obo:FOODON_00002476 ObjectSomeValuesFrom(obo:RO_0000086 obo:FOODON_03430147))
 
@@ -21881,7 +21886,15 @@ SubClassOf(obo:FOODON_00002710 obo:FOODON_00002824)
 
 # Class: obo:FOODON_00002711 (cracker)
 
-SubClassOf(obo:FOODON_00002711 obo:FOODON_00001917)
+AnnotationAssertion(obo:IAO_0000114 obo:FOODON_00002711 obo:IAO_0000122)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_00002711 "A cracker is a flat, dry baked food typically made with flour. In UK English, crackers are sometimes called water biscuits, savoury biscuits or biscuits."@en)
+AnnotationAssertion(obo:IAO_0000117 obo:FOODON_00002711 <https://orcid.org/0000-0002-8844-9165>)
+AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00002711 "https://en.wikipedia.org/wiki/Cracker_(food)"^^xsd:anyURI)
+AnnotationAssertion(dcterms:date obo:FOODON_00002711 "2019-06-27T23:36:40Z"^^xsd:dateTime)
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00002711 "savoury biscuit"@en-br)
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_00002711 "water biscuit"@en-br)
+AnnotationAssertion(rdfs:label obo:FOODON_00002711 "cracker"@en)
+SubClassOf(obo:FOODON_00002711 obo:FOODON_03311631)
 SubClassOf(obo:FOODON_00002711 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400242))
 
 # Class: obo:FOODON_00002712 (dog treat)
@@ -22923,7 +22936,8 @@ AnnotationAssertion(obo:IAO_0000119 obo:FOODON_00002848 wikipedia:Enchilada)
 AnnotationAssertion(dcterms:contributor obo:FOODON_00002848 <https://orcid.org/0000-0002-8844-9165>)
 AnnotationAssertion(dcterms:date obo:FOODON_00002848 "2019-08-07T16:59:52Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:FOODON_00002848 "enchilada"@en)
-SubClassOf(obo:FOODON_00002848 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_00002848 obo:FOODON_00002151)
+SubClassOf(obo:FOODON_00002848 obo:FOODON_00002501)
 
 # Class: obo:FOODON_00002849 (fried rice)
 
@@ -31208,6 +31222,7 @@ SubClassOf(obo:FOODON_03301303 obo:FOODON_00003528)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03301304 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03301304 siren:F1304)
 AnnotationAssertion(rdfs:label obo:FOODON_03301304 "batter"@en)
+AnnotationAssertion(rdfs:seeAlso obo:FOODON_03301304 <https://www.thespruceeats.com/batter-vs-dough-427616>)
 SubClassOf(obo:FOODON_03301304 obo:FOODON_00001626)
 
 # Class: obo:FOODON_03301305 (fructose food product)
@@ -34671,7 +34686,7 @@ SubClassOf(obo:FOODON_03301929 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03301930 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03301930 siren:F1930)
 AnnotationAssertion(rdfs:label obo:FOODON_03301930 "pie (sweetened)"@en)
-SubClassOf(obo:FOODON_03301930 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03301930 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03301930 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03301931 (wheat roll or bun)
@@ -34695,7 +34710,6 @@ SubClassOf(obo:FOODON_03301932 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03301935 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03301935 siren:F1935)
 AnnotationAssertion(rdfs:label obo:FOODON_03301935 "dough (ready-to-bake, commercially prepared)"@en)
-SubClassOf(obo:FOODON_03301935 obo:FOODON_00001917)
 SubClassOf(obo:FOODON_03301935 obo:FOODON_03311552)
 
 # Class: obo:FOODON_03301936 (bakery product (frozen))
@@ -37768,7 +37782,7 @@ SubClassOf(obo:FOODON_03302466 obo:FOODON_00002351)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03302467 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03302467 siren:F2467)
 AnnotationAssertion(rdfs:label obo:FOODON_03302467 "date nut bar"@en)
-SubClassOf(obo:FOODON_03302467 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03302467 obo:FOODON_03311631)
 SubClassOf(obo:FOODON_03302467 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03301246))
 SubClassOf(obo:FOODON_03302467 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400203))
 
@@ -38052,11 +38066,11 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03302521 siren:F2521)
 AnnotationAssertion(rdfs:label obo:FOODON_03302521 "butter (vanilla-flavored)"@en)
 SubClassOf(obo:FOODON_03302521 obo:FOODON_00001772)
 
-# Class: obo:FOODON_03302522 (butter-flavored bakery product)
+# Class: obo:FOODON_03302522 (bakery product (butter-flavored))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03302522 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03302522 siren:F2522)
-AnnotationAssertion(rdfs:label obo:FOODON_03302522 "butter-flavored bakery product"@en)
+AnnotationAssertion(rdfs:label obo:FOODON_03302522 "bakery product (butter-flavored)"@en)
 SubClassOf(obo:FOODON_03302522 obo:FOODON_00001626)
 
 # Class: obo:FOODON_03302523 (butter-flavored candy)
@@ -41780,7 +41794,7 @@ SubClassOf(obo:FOODON_03303212 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03303213 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03303213 siren:F3213)
 AnnotationAssertion(rdfs:label obo:FOODON_03303213 "oat cracker"@en)
-SubClassOf(obo:FOODON_03303213 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_03303213 obo:FOODON_00002711)
 SubClassOf(obo:FOODON_03303213 ObjectSomeValuesFrom(obo:RO_0001000 obo:NCBITaxon_4498))
 SubClassOf(obo:FOODON_03303213 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400242))
 
@@ -43465,8 +43479,9 @@ SubClassOf(obo:FOODON_03303670 obo:FOODON_00001013)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03303672 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03303672 siren:F3672)
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:FOODON_03303672 "cheese bread"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_03303672 "cheese loaf"@en)
-SubClassOf(obo:FOODON_03303672 obo:FOODON_03311631)
+SubClassOf(obo:FOODON_03303672 obo:FOODON_00001183)
 SubClassOf(obo:FOODON_03303672 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400115))
 
 # Class: obo:FOODON_03303673 (pasteurized process cheese spread flavored with grape pits)
@@ -44417,7 +44432,7 @@ SubClassOf(obo:FOODON_03303870 obo:FOODON_00002231)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03303871 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03303871 siren:F3871)
 AnnotationAssertion(rdfs:label obo:FOODON_03303871 "cheese turnover"@en)
-SubClassOf(obo:FOODON_03303871 obo:FOODON_00001779)
+SubClassOf(obo:FOODON_03303871 obo:FOODON_00005804)
 SubClassOf(obo:FOODON_03303871 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
 
 # Class: obo:FOODON_03303872 (bone marrow broth)
@@ -58779,9 +58794,15 @@ SubClassOf(obo:FOODON_03306542 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 # Class: obo:FOODON_03306543 (wiesbadner tartlet)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306543 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000116 obo:FOODON_03306543 "Damion Dooley's note: is this a valid product type?"@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306543 siren:F6543)
+AnnotationAssertion(rdfs:comment obo:FOODON_03306543 "SIREN DB annotation:
+* whole, shape achieved by forming, thickness 1.5-7 cm. FOODON:03430105
+* food filling process FOODON:03460207
+* ingredient: grain added FOODON:03460152
+* ingredient: sucrose added FOODON:03460158"@en)
 AnnotationAssertion(rdfs:label obo:FOODON_03306543 "wiesbadner tartlet"@en)
-SubClassOf(obo:FOODON_03306543 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03306543 obo:FOODON_00005804)
 SubClassOf(obo:FOODON_03306543 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03306545 (meat (canned))
@@ -59949,12 +59970,12 @@ SubClassOf(obo:FOODON_03306767 obo:FOODON_03316579)
 SubClassOf(obo:FOODON_03306767 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03306767 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03316339))
 
-# Class: obo:FOODON_03306768 (cheese pie)
+# Class: obo:FOODON_03306768 (cheese pie (baked))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306768 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306768 siren:F6768)
-AnnotationAssertion(rdfs:label obo:FOODON_03306768 "cheese pie"@en)
-SubClassOf(obo:FOODON_03306768 obo:FOODON_00002114)
+AnnotationAssertion(rdfs:label obo:FOODON_03306768 "cheese pie (baked)"@en)
+SubClassOf(obo:FOODON_03306768 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03306768 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
 
 # Class: obo:FOODON_03306770 (pineapple pie)
@@ -59978,13 +59999,16 @@ SubClassOf(obo:FOODON_03306771 obo:FOODON_03306766)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306772 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306772 siren:F6772)
 AnnotationAssertion(rdfs:label obo:FOODON_03306772 "cream pie made with synthetic topping or filling"@en)
-SubClassOf(obo:FOODON_03306772 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03306772 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03306772 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03306773 (pie crust)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306773 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03306773 "A thin shell made of pastry dough shaped in the form of a pie plate."@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306773 siren:F6773)
+AnnotationAssertion(rdfs:label obo:FOODON_03306773 "pie crust"@en)
+SubClassOf(obo:FOODON_03306773 obo:FOODON_00001212)
 
 # Class: obo:FOODON_03306774 (pie filling (artificially flavored, colored, canned))
 
@@ -60023,8 +60047,7 @@ SubClassOf(obo:FOODON_03306778 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306779 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306779 siren:F6779)
 AnnotationAssertion(rdfs:label obo:FOODON_03306779 "pie (frozen)"@en)
-EquivalentClasses(obo:FOODON_03306779 ObjectIntersectionOf(obo:FOODON_00002114 obo:FOODON_03302148))
-SubClassOf(obo:FOODON_03306779 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03306779 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03306779 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03306780 (cherry pie mix)
@@ -60034,12 +60057,12 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306780 siren:F6780)
 AnnotationAssertion(rdfs:label obo:FOODON_03306780 "cherry pie mix"@en)
 SubClassOf(obo:FOODON_03306780 obo:FOODON_00001717)
 
-# Class: obo:FOODON_03306781 (pecan pie)
+# Class: obo:FOODON_03306781 (pecan pie (baked))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306781 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306781 siren:F6781)
-AnnotationAssertion(rdfs:label obo:FOODON_03306781 "pecan pie"@en)
-SubClassOf(obo:FOODON_03306781 obo:FOODON_00002114)
+AnnotationAssertion(rdfs:label obo:FOODON_03306781 "pecan pie (baked)"@en)
+SubClassOf(obo:FOODON_03306781 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03306781 ObjectSomeValuesFrom(obo:FOODON_00002420 obo:FOODON_03420108))
 SubClassOf(obo:FOODON_03306781 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
@@ -60323,6 +60346,7 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03306826 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03306826 siren:F6826)
 AnnotationAssertion(rdfs:label obo:FOODON_03306826 "dough (white, enriched, frozen)"@en)
 SubClassOf(obo:FOODON_03306826 obo:FOODON_00002347)
+SubClassOf(obo:FOODON_03306826 obo:FOODON_03311552)
 SubClassOf(obo:FOODON_03306826 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
 # Class: obo:FOODON_03306827 (wheat dough (enriched, frozen))
@@ -72688,12 +72712,12 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03309485 siren:F9485)
 AnnotationAssertion(rdfs:label obo:FOODON_03309485 "ginseng root (raw)"@en)
 SubClassOf(obo:FOODON_03309485 obo:FOODON_00003718)
 
-# Class: obo:FOODON_03309486 (squash pie)
+# Class: obo:FOODON_03309486 (squash pie (baked))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03309486 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03309486 siren:F9486)
-AnnotationAssertion(rdfs:label obo:FOODON_03309486 "squash pie"@en)
-SubClassOf(obo:FOODON_03309486 obo:FOODON_00002114)
+AnnotationAssertion(rdfs:label obo:FOODON_03309486 "squash pie (baked)"@en)
+SubClassOf(obo:FOODON_03309486 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03309486 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03301577))
 SubClassOf(obo:FOODON_03309486 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
 
@@ -77662,12 +77686,12 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03310499 siren:F10499)
 AnnotationAssertion(rdfs:label obo:FOODON_03310499 "cow milk (high temperature short time)"@en)
 SubClassOf(obo:FOODON_03310499 obo:FOODON_03302116)
 
-# Class: obo:FOODON_03310541 (tuna pot pie)
+# Class: obo:FOODON_03310541 (tuna pot pie (baked))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03310541 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03310541 siren:F10541)
-AnnotationAssertion(rdfs:label obo:FOODON_03310541 "tuna pot pie"@en)
-SubClassOf(obo:FOODON_03310541 obo:FOODON_00002114)
+AnnotationAssertion(rdfs:label obo:FOODON_03310541 "tuna pot pie (baked)"@en)
+SubClassOf(obo:FOODON_03310541 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03310541 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
 
 # Class: obo:FOODON_03310545 (scombroid fish (raw))
@@ -78402,23 +78426,6 @@ AnnotationAssertion(rdfs:label obo:FOODON_03310659 "chicken nugget (raw)"@en)
 EquivalentClasses(obo:FOODON_03310659 ObjectIntersectionOf(obo:FOODON_00002672 obo:FOODON_03311126))
 SubClassOf(obo:FOODON_03310659 obo:FOODON_00002672)
 
-# Class: obo:FOODON_03310662 (bakery product (not further specified))
-
-AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03310662 obo:IAO_0000428)
-AnnotationAssertion(dcterms:contributor obo:FOODON_03310662 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03310662 siren:F10662)
-AnnotationAssertion(rdfs:comment obo:FOODON_03310662 "Need to determine if SIREN database has this marked as having wheat
-
-SIREN DB annotation:
-* whole, shape achieved by forming FOODON:03430147
-* fully heat-treated FOODON:03440014
-* seed (anatomical part) FOODON:03420155
-* food baking process FOODON:03450005
-* ingredient: flavoring, spice or herb added FOODON:03460227"@en)
-AnnotationAssertion(rdfs:label obo:FOODON_03310662 "bakery product (not further specified)"@en)
-SubClassOf(obo:FOODON_03310662 obo:FOODON_00001626)
-SubClassOf(obo:FOODON_03310662 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
-
 # Class: obo:FOODON_03310663 (mayonnaise-type product (reduced calorie))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03310663 obo:IAO_0000428)
@@ -78676,7 +78683,7 @@ SubClassOf(obo:FOODON_03310704 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03310705 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03310705 siren:F10705)
 AnnotationAssertion(rdfs:label obo:FOODON_03310705 "pie crust mix"@en)
-SubClassOf(obo:FOODON_03310705 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03310705 obo:FOODON_00001212)
 SubClassOf(obo:FOODON_03310705 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400160))
 
 # Class: obo:FOODON_03310707 (chocolate cake mix, devil's food)
@@ -79026,7 +79033,7 @@ SubClassOf(obo:FOODON_03310772 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03310773 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03310773 siren:F10773)
 AnnotationAssertion(rdfs:label obo:FOODON_03310773 "pie (unsweetened, served as entree)"@en)
-SubClassOf(obo:FOODON_03310773 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03310773 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03310773 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
 
 # Class: obo:FOODON_03310774 (breakfast cereal (fortified, hot))
@@ -80770,7 +80777,6 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03311082 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311082 siren:F11082)
 AnnotationAssertion(rdfs:label obo:FOODON_03311082 "cream pie (frozen)"@en)
 EquivalentClasses(obo:FOODON_03311082 ObjectIntersectionOf(obo:FOODON_03306778 obo:FOODON_03306779))
-SubClassOf(obo:FOODON_03311082 obo:FOODON_00001779)
 SubClassOf(obo:FOODON_03311082 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03311083 (capsicum pepper (chopped))
@@ -84044,20 +84050,23 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311628 siren:F11628)
 AnnotationAssertion(rdfs:label obo:FOODON_03311628 "beverage syrup (fruit juice-based)"@en)
 SubClassOf(obo:FOODON_03311628 obo:FOODON_03316006)
 
-# Class: obo:FOODON_03311630 (baking mix)
+# Class: obo:FOODON_03311630 (grain based baking mix)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03311630 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311630 siren:F11630)
-AnnotationAssertion(rdfs:label obo:FOODON_03311630 "baking mix"@en)
+AnnotationAssertion(rdfs:label obo:FOODON_03311630 "grain based baking mix"@en)
 SubClassOf(obo:FOODON_03311630 obo:FOODON_00001917)
 SubClassOf(obo:FOODON_03311630 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
 # Class: obo:FOODON_03311631 (baked good)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03311631 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03311631 "Food material which has undergone baking."@en)
+AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311631 siren:F10662)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03311631 siren:F11631)
 AnnotationAssertion(rdfs:label obo:FOODON_03311631 "baked good"@en)
 SubClassOf(obo:FOODON_03311631 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03311631 ObjectSomeValuesFrom(obo:OBI_0000312 obo:FOODON_03450005))
 
 # Class: obo:FOODON_03311632 (cake yellow)
 
@@ -85398,11 +85407,12 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03312034 siren:F12034)
 AnnotationAssertion(rdfs:label obo:FOODON_03312034 "churro"@en)
 SubClassOf(obo:FOODON_03312034 obo:FOODON_00001847)
 
-# Class: obo:FOODON_03312035 (bread product)
+# Class: obo:FOODON_03312035 (wheat bread product)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03312035 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03312035 siren:F12035)
-AnnotationAssertion(rdfs:label obo:FOODON_03312035 "bread product"@en)
+AnnotationAssertion(rdfs:label obo:FOODON_03312035 "wheat bread product"@en)
+SubClassOf(obo:FOODON_03312035 obo:FOODON_00001183)
 SubClassOf(obo:FOODON_03312035 obo:FOODON_00002347)
 SubClassOf(obo:FOODON_03312035 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
@@ -85428,7 +85438,6 @@ AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03312038 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasBroadSynonym obo:FOODON_03312038 "pot pie"@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03312038 siren:F12038)
 AnnotationAssertion(rdfs:label obo:FOODON_03312038 "vegetable pie (baked)"@en)
-SubClassOf(obo:FOODON_03312038 obo:FOODON_00002114)
 SubClassOf(obo:FOODON_03312038 obo:FOODON_03317288)
 SubClassOf(obo:FOODON_03312038 ObjectSomeValuesFrom(obo:FOODON_00001563 obo:FOODON_03315308))
 SubClassOf(obo:FOODON_03312038 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400100))
@@ -86548,7 +86557,7 @@ SubClassOf(obo:FOODON_03315199 obo:FOODON_03315281)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315200 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315200 siren:F15200)
 AnnotationAssertion(rdfs:label obo:FOODON_03315200 "pudding-filled pie"@en)
-SubClassOf(obo:FOODON_03315200 obo:FOODON_00002114)
+SubClassOf(obo:FOODON_03315200 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03315200 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03315201 (vitamin and mineral preparation)
@@ -87356,9 +87365,10 @@ SubClassOf(obo:FOODON_03315368 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 # Class: obo:FOODON_03315369 (mandoo skin)
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315369 obo:IAO_0000428)
+AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03315369 "A thin, round dough wrapper used to make Korean dumplings."@en)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315369 siren:F15369)
 AnnotationAssertion(rdfs:label obo:FOODON_03315369 "mandoo skin"@en)
-SubClassOf(obo:FOODON_03315369 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_03315369 obo:FOODON_03311552)
 SubClassOf(obo:FOODON_03315369 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400107))
 
 # Class: obo:FOODON_03315372 (yookpo)
@@ -88749,7 +88759,7 @@ SubClassOf(obo:FOODON_03315618 obo:FOODON_03315013)
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03315619 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03315619 siren:F15619)
 AnnotationAssertion(rdfs:label obo:FOODON_03315619 "figure-of-eight"@en)
-SubClassOf(obo:FOODON_03315619 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_03315619 obo:FOODON_00005804)
 SubClassOf(obo:FOODON_03315619 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
 # Class: obo:FOODON_03315620 (soup (thick))
@@ -91123,7 +91133,7 @@ SubClassOf(obo:FOODON_03316066 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03316069 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03316069 siren:F16069)
 AnnotationAssertion(rdfs:label obo:FOODON_03316069 "bread malt"@en)
-SubClassOf(obo:FOODON_03316069 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03316069 obo:FOODON_00001183)
 
 # Class: obo:FOODON_03316070 (chorizo)
 
@@ -93124,12 +93134,12 @@ AnnotationAssertion(rdfs:label obo:FOODON_03316464 "gravy powder"@en)
 SubClassOf(obo:FOODON_03316464 obo:FOODON_00002128)
 SubClassOf(obo:FOODON_03316464 ObjectSomeValuesFrom(obo:RO_0001000 obo:FOODON_03411016))
 
-# Class: obo:FOODON_03316465 (bakery good (lye treated))
+# Class: obo:FOODON_03316465 (bakery product (lye treated))
 
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03316465 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03316465 siren:F16465)
-AnnotationAssertion(rdfs:label obo:FOODON_03316465 "bakery good (lye treated)"@en)
-SubClassOf(obo:FOODON_03316465 obo:FOODON_00001917)
+AnnotationAssertion(rdfs:label obo:FOODON_03316465 "bakery product (lye treated)"@en)
+SubClassOf(obo:FOODON_03316465 obo:FOODON_00001626)
 SubClassOf(obo:FOODON_03316465 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400191))
 
 # Class: obo:FOODON_03316466 (walnut (whole or pieces))
@@ -93845,7 +93855,7 @@ SubClassOf(obo:FOODON_03316602 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03316604 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03316604 siren:F16604)
 AnnotationAssertion(rdfs:label obo:FOODON_03316604 "bread lecithin"@en)
-SubClassOf(obo:FOODON_03316604 obo:FOODON_00001626)
+SubClassOf(obo:FOODON_03316604 obo:FOODON_00001183)
 SubClassOf(obo:FOODON_03316604 obo:FOODON_03412972)
 SubClassOf(obo:FOODON_03316604 ObjectSomeValuesFrom(obo:RO_0001000 obo:CHEBI_61995))
 
@@ -97848,8 +97858,8 @@ SubClassOf(obo:FOODON_03317286 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03
 AnnotationAssertion(obo:IAO_0000114 obo:FOODON_03317288 obo:IAO_0000428)
 AnnotationAssertion(oboInOwl:hasDbXref obo:FOODON_03317288 siren:F17288)
 AnnotationAssertion(rdfs:label obo:FOODON_03317288 "pie (baked)"@en)
-EquivalentClasses(obo:FOODON_03317288 ObjectIntersectionOf(obo:FOODON_00002114 obo:FOODON_00002456))
-SubClassOf(obo:FOODON_03317288 obo:FOODON_00002114)
+EquivalentClasses(obo:FOODON_03317288 ObjectIntersectionOf(obo:FOODON_00002456 obo:FOODON_00002476))
+SubClassOf(obo:FOODON_03317288 obo:FOODON_00002476)
 SubClassOf(obo:FOODON_03317288 ObjectSomeValuesFrom(obo:RO_0002350 obo:FOODON_03400253))
 
 # Class: obo:FOODON_03317289 (meat and vegetable patty)
@@ -100677,9 +100687,10 @@ AnnotationAssertion(obo:IAO_0000116 obo:FOODON_03601019 "Could possibly fit unde
 AnnotationAssertion(obo:IAO_0000119 obo:FOODON_03601019 "https://en.wikipedia.org/wiki/Cobbler_%28food%29")
 AnnotationAssertion(dcterms:contributor obo:FOODON_03601019 <https://orcid.org/0000-0001-5193-0062>)
 AnnotationAssertion(dcterms:contributor obo:FOODON_03601019 <https://orcid.org/0000-0001-8008-8249>)
+AnnotationAssertion(dcterms:date obo:FOODON_03601019 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(schema:image obo:FOODON_03601019 <https://upload.wikimedia.org/wikipedia/commons/6/63/Plum_Blueberry_Cobbler.jpg>)
 AnnotationAssertion(rdfs:label obo:FOODON_03601019 "cobbler"@en)
-SubClassOf(obo:FOODON_03601019 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_03601019 obo:FOODON_03311631)
 
 # Class: obo:FOODON_03601020 (crumble)
 
@@ -100688,10 +100699,11 @@ AnnotationAssertion(obo:IAO_0000115 obo:FOODON_03601020 "A bakery food product w
 AnnotationAssertion(obo:IAO_0000119 obo:FOODON_03601020 "https://en.wikipedia.org/wiki/Crumble")
 AnnotationAssertion(dcterms:contributor obo:FOODON_03601020 <https://orcid.org/0000-0001-5193-0062>)
 AnnotationAssertion(dcterms:contributor obo:FOODON_03601020 <https://orcid.org/0000-0001-8008-8249>)
+AnnotationAssertion(dcterms:date obo:FOODON_03601020 "2022-10-20T17:11:49.301Z"^^xsd:dateTime)
 AnnotationAssertion(schema:image obo:FOODON_03601020 <https://upload.wikimedia.org/wikipedia/commons/1/14/Crumble.jpg>)
 AnnotationAssertion(rdfs:label obo:FOODON_03601020 "crumble"@en)
 AnnotationAssertion(rdfs:seeAlso obo:FOODON_03601020 "https://www.bbcgoodfood.com/recipes/collection/crumble-recipes")
-SubClassOf(obo:FOODON_03601020 obo:FOODON_00001917)
+SubClassOf(obo:FOODON_03601020 obo:FOODON_03311631)
 
 # Class: obo:FOODON_03601021 (chaat)
 
